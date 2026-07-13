@@ -8,10 +8,17 @@
 <link rel="icon" type="image/png" href="Images/keclogo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+<div class="royal-bg" aria-hidden="true">
+  <span class="mote"></span><span class="mote"></span><span class="mote"></span>
+  <span class="mote"></span><span class="mote"></span><span class="mote"></span>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- ===== Loader ===== -->
 <div id="loader">
@@ -51,8 +58,32 @@
 
   <!-- ===== Hero ===== -->
   <section class="hero" id="hero">
-    <div class="hero-bg"></div>
+    <div class="hero-bg">
+      <span class="sparkle s1" aria-hidden="true"></span>
+      <span class="sparkle s2" aria-hidden="true"></span>
+      <span class="sparkle s3" aria-hidden="true"></span>
+      <span class="sparkle s4" aria-hidden="true"></span>
+      <span class="sparkle s5" aria-hidden="true"></span>
+    </div>
     <div class="hero-content reveal">
+      <span class="hero-frame-corner tl" aria-hidden="true"></span>
+      <span class="hero-frame-corner tr" aria-hidden="true"></span>
+      <span class="hero-frame-corner bl" aria-hidden="true"></span>
+      <span class="hero-frame-corner br" aria-hidden="true"></span>
+
+      <div class="crest" aria-hidden="true">
+        <svg viewBox="0 0 96 96" fill="none" stroke="currentColor">
+          <circle cx="48" cy="52" r="30" stroke-width="1.4"/>
+          <circle cx="48" cy="52" r="35" stroke-width="0.8" opacity="0.45"/>
+          <path d="M33 34 L33 24 L41 30 L48 19 L55 30 L63 24 L63 34 Z" fill="rgba(210,180,140,0.22)" stroke-width="1.5" stroke-linejoin="round"/>
+          <circle cx="33" cy="22.5" r="1.7" fill="currentColor" stroke="none"/>
+          <circle cx="48" cy="17" r="1.9" fill="currentColor" stroke="none"/>
+          <circle cx="63" cy="22.5" r="1.7" fill="currentColor" stroke="none"/>
+          <path d="M40 76 q8 6 16 0" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="crest-mono">ITA</span>
+      </div>
+
       <p class="eyebrow">Information Technology Association Presents</p>
       <h1>Inaugural Ceremony <span>2026</span></h1>
       <p class="hero-sub">The Management, Principal, Faculty, Staff and Student Members of the<br>
@@ -99,6 +130,7 @@
   <!-- ===== Ceremony Details ===== -->
   <section class="section" id="details">
     <div class="section-head reveal">
+      <div class="ornament" aria-hidden="true"><span class="line"></span><span class="diamond"></span><span class="line right"></span></div>
       <p class="section-tag">Event Details</p>
       <h2>Inaugural Ceremony of ITA Activities</h2>
       <p class="section-desc">All the details you need for the inaugural function, in one place.</p>
@@ -139,6 +171,7 @@
   <!-- ===== Invitation Viewer ===== -->
   <section class="section alt" id="invitation">
     <div class="section-head reveal">
+      <div class="ornament" aria-hidden="true"><span class="line"></span><span class="diamond"></span><span class="line right"></span></div>
       <p class="section-tag">Official Invite</p>
       <h2>View the Invitation</h2>
       <p class="section-desc">Click on the invitation card below to view it in full size, or use it to save and share.</p>
@@ -164,6 +197,7 @@
   <!-- ===== Additional Event ===== -->
   <section class="section" id="empowerment">
     <div class="section-head reveal">
+      <div class="ornament" aria-hidden="true"><span class="line"></span><span class="diamond"></span><span class="line right"></span></div>
       <p class="section-tag">Same Day &middot; Additional Programme</p>
       <h2>Women Empowerment Session</h2>
       <p class="section-desc">A special session on the same day, conducted by our Chief Guest.</p>
@@ -197,6 +231,10 @@
   <!-- ===== Office Bearers Teaser ===== -->
   <section class="section" id="bearers-teaser">
     <div class="bearers-banner reveal">
+      <span class="ember e1" aria-hidden="true"></span>
+      <span class="ember e2" aria-hidden="true"></span>
+      <span class="ember e3" aria-hidden="true"></span>
+      <span class="ember e4" aria-hidden="true"></span>
       <div class="bearers-icon">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="3.2"/><circle cx="17" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.6-6 5.5-6s5.5 2.4 5.5 6"/><path d="M11.5 14.3c.9-.6 2-.9 3-.9 2.9 0 5.5 2.4 5.5 6"/></svg>
       </div>
@@ -234,7 +272,7 @@
   </div>
   <div class="footer-bottom">
     <p>&copy; <span id="year"></span> Information Technology Association, Kongu Engineering College. All rights reserved.</p>
-    <p class="dev-credit">Designed &amp; Developed by <span>MohanRaja</span></p>
+    <p class="dev-credit">Designed &amp; Developed by <a href="https://mohanraja.me" target="_blank" rel="noopener noreferrer" class="dev-credit-link"><span>MohanRaja</span></a></p>
   </div>
 </footer>
 

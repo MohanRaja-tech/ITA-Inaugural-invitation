@@ -33,6 +33,56 @@ document.addEventListener('DOMContentLoaded', () => {
     onScroll();
   }
 
+  /* ---------- Scroll progress bar ---------- */
+  const progressBar = document.getElementById('scrollProgress');
+  if (progressBar) {
+    const updateProgress = () => {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      const pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
+      progressBar.style.width = pct + '%';
+    };
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    window.addEventListener('resize', updateProgress);
+    updateProgress();
+  }
+
+  /* ---------- Mouse parallax + tilt (pointer devices only) ---------- */
+  const supportsHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  if (supportsHover) {
+    const heroSection = document.querySelector('.hero');
+    const heroBg = heroSection ? heroSection.querySelector('.hero-bg') : null;
+    if (heroSection && heroBg) {
+      heroSection.addEventListener('mousemove', (e) => {
+        const r = heroSection.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        heroBg.style.setProperty('--px', (x * 26).toFixed(1) + 'px');
+        heroBg.style.setProperty('--py', (y * 26).toFixed(1) + 'px');
+      });
+      heroSection.addEventListener('mouseleave', () => {
+        heroBg.style.setProperty('--px', '0px');
+        heroBg.style.setProperty('--py', '0px');
+      });
+    }
+
+    const addTilt = (el, max = 6) => {
+      if (!el) return;
+      el.addEventListener('mousemove', (e) => {
+        const r = el.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - 0.5;
+        const py = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = `perspective(900px) rotateX(${(-py * max).toFixed(2)}deg) rotateY(${(px * max).toFixed(2)}deg) translateY(-4px)`;
+      });
+      el.addEventListener('mouseleave', () => {
+        el.style.transform = '';
+      });
+    };
+    addTilt(document.querySelector('.guest-card'));
+    addTilt(document.querySelector('.invitation-frame'), 5);
+  }
+
   /* ---------- Mobile nav ---------- */
   const navToggle = document.getElementById('navToggle');
   const mainNav = document.getElementById('mainNav');
@@ -74,6 +124,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const eventDate = new Date('2026-07-15T11:00:00+05:30').getTime();
     const pad = (n) => String(n).padStart(2, '0');
 
+    const setDigit = (el, value) => {
+      const str = pad(value);
+      if (el.textContent === str) return;
+      el.textContent = str;
+      el.classList.remove('pulse');
+      void el.offsetWidth;
+      el.classList.add('pulse');
+    };
+
     let timerId;
     function updateCountdown() {
       const diff = eventDate - Date.now();
@@ -89,10 +148,10 @@ document.addEventListener('DOMContentLoaded', () => {
       const mins = Math.floor((diff / (1000 * 60)) % 60);
       const secs = Math.floor((diff / 1000) % 60);
 
-      cdDays.textContent = pad(days);
-      cdHours.textContent = pad(hours);
-      cdMins.textContent = pad(mins);
-      cdSecs.textContent = pad(secs);
+      setDigit(cdDays, days);
+      setDigit(cdHours, hours);
+      setDigit(cdMins, mins);
+      setDigit(cdSecs, secs);
     }
 
     updateCountdown();

@@ -8,10 +8,17 @@
 <link rel="icon" type="image/png" href="Images/keclogo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+<div class="royal-bg" aria-hidden="true">
+  <span class="mote"></span><span class="mote"></span><span class="mote"></span>
+  <span class="mote"></span><span class="mote"></span><span class="mote"></span>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- ===== Loader ===== -->
 <div id="loader">
@@ -51,241 +58,399 @@
 
   <!-- ===== Page Hero ===== -->
   <section class="page-hero">
+    <span class="sparkle s1" aria-hidden="true"></span>
+    <span class="sparkle s2" aria-hidden="true"></span>
+    <span class="sparkle s3" aria-hidden="true"></span>
+    <span class="sparkle s4" aria-hidden="true"></span>
+    <span class="sparkle s5" aria-hidden="true"></span>
     <div class="breadcrumb reveal">
       <a href="index.html">Home</a>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:14px;height:14px;"><path d="M9 6l6 6-6 6"/></svg>
       <span>Office Bearers</span>
     </div>
+    <div class="ornament reveal" aria-hidden="true"><span class="line"></span><span class="diamond"></span><span class="line right"></span></div>
     <h1 class="reveal">Our Office Bearers</h1>
     <p class="reveal">Information Technology Association &middot; Kongu Engineering College — meet the patrons, faculty co-ordinators and student office bearers who organize and drive ITA's activities.</p>
   </section>
 
-  <!-- ===== Leadership ===== -->
+  <!-- ===== Office Bearers ===== -->
   <section class="section" id="leadership" style="padding-top:60px;">
     <div class="section-head reveal">
+      <div class="ornament" aria-hidden="true"><span class="line"></span><span class="diamond"></span><span class="line right"></span></div>
       <p class="section-tag">Leadership</p>
-      <h2>Patrons &amp; President</h2>
+      <h2>Leadership</h2>
     </div>
-
-    <div class="leadership-grid reveal">
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l4 3 5-6 5 6 4-3-2 11H5L3 8Z"/></svg>
-        </div>
-        <p class="leader-role">Chief Patron</p>
-        <p class="leader-name">Thiru. E.R.K. Krishnan, M.Com</p>
-        <p class="leader-desig">Correspondent</p>
+    <div class="person-grid reveal">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/krishnan.png" alt="Thiru. E.R.K. Krishnan" loading="lazy"></div>
+        <p class="person-name">Thiru. E.R.K. Krishnan</p>
+        <p class="person-role">Chief Patron · Correspondent</p>
       </div>
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
-        </div>
-        <p class="leader-role">Patron</p>
-        <p class="leader-name">Dr. R. Parameshwaran, M.E., Ph.D</p>
-        <p class="leader-desig">Principal</p>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/parameshwaran.jpg" alt="Dr. R. Parameshwaran" loading="lazy"></div>
+        <p class="person-name">Dr. R. Parameshwaran</p>
+        <p class="person-role">Patron · Principal</p>
       </div>
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
-        </div>
-        <p class="leader-role">President</p>
-        <p class="leader-name">Dr. S. Varadhaganapathy, M.E., Ph.D</p>
-        <p class="leader-desig">HOD / IT</p>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/varadhaganapathy.jpg" alt="Dr. S. Varadhaganapathy" loading="lazy"></div>
+        <p class="person-name">Dr. S. Varadhaganapathy</p>
+        <p class="person-role">President · HOD / IT</p>
       </div>
     </div>
 
-    <div class="section-head reveal" style="margin-bottom:32px;">
+    <div class="section-head reveal">
+      <div class="ornament" aria-hidden="true"><span class="line"></span><span class="diamond"></span><span class="line right"></span></div>
       <p class="section-tag">Guidance</p>
       <h2>Faculty Co-ordinators</h2>
     </div>
-    <div class="leadership-grid reveal">
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
-        </div>
-        <p class="leader-name">Dr. S. Anandamurugan</p>
+    <div class="person-grid reveal">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/anandamurugan.jpg" alt="Dr. S. Anandamurugan" loading="lazy"></div>
+        <p class="person-name">Dr. S. Anandamurugan</p>
+        <p class="person-role">Faculty Co-ordinator</p>
       </div>
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
-        </div>
-        <p class="leader-name">Ms. K. Sruthi</p>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/sruthi.jpg" alt="Ms. K. Sruthi" loading="lazy"></div>
+        <p class="person-name">Ms. K. Sruthi</p>
+        <p class="person-role">Faculty Co-ordinator</p>
       </div>
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
-        </div>
-        <p class="leader-name">Ms. M. E. Prathika</p>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/prathika.jpg" alt="Ms. M. E. Prathika" loading="lazy"></div>
+        <p class="person-name">Ms. M. E. Prathika</p>
+        <p class="person-role">Faculty Co-ordinator</p>
+      </div>
+    </div>
+
+    <div class="section-head reveal">
+      <div class="ornament" aria-hidden="true"><span class="line"></span><span class="diamond"></span><span class="line right"></span></div>
+      <p class="section-tag">Office Bearers</p>
+      <h2>Secretary & Treasurer</h2>
+    </div>
+    <div class="person-grid reveal">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/yunus.jpg" alt="Mr. A. Mohammed Yunus" loading="lazy" style="object-position:center top;"></div>
+        <p class="person-name">Mr. A. Mohammed Yunus</p>
+        <p class="person-role">Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/shreyaa.jpg" alt="Ms. J. Shreyaa" loading="lazy"></div>
+        <p class="person-name">Ms. J. Shreyaa</p>
+        <p class="person-role">Treasurer</p>
       </div>
     </div>
 
     <div class="bearers-divider reveal"><span>Student Office Bearers</span></div>
 
-    <!-- Secretary & Treasurer -->
-    <div class="leadership-grid reveal">
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
-        </div>
-        <p class="leader-role">Secretary</p>
-        <p class="leader-name">Mr. A. Mohammed Yunus</p>
+    <div class="team-block reveal">
+      <h3 class="team-title">Additional Secretaries</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/hansiga.jpg" alt="Ms. P. Hansiga" loading="lazy"></div>
+        <p class="person-name">Ms. P. Hansiga</p>
+        <p class="person-role">Additional Secretary</p>
       </div>
-      <div class="leader-card">
-        <div class="leader-avatar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
-        </div>
-        <p class="leader-role">Treasurer</p>
-        <p class="leader-name">Ms. J. Shreyaa</p>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/mohanraja.jpg" alt="Mr. V. Mohanraja" loading="lazy"></div>
+        <p class="person-name">Mr. V. Mohanraja</p>
+        <p class="person-role">Additional Secretary</p>
       </div>
-    </div>
-
-    <!-- Grouped teams -->
-    <div class="bearer-groups reveal" style="margin-top:36px;">
-
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.6-6 6.5-6"/><path d="M11 14.3c1-.6 2-.9 3-.9 2.9 0 5.5 2.4 5.5 6"/></svg>
-          </div>
-          <h3>Additional Secretaries</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Ms. P. Hansiga</span>
-          <span class="name-pill">Mr. V. Mohanraja</span>
-          <span class="name-pill">Mr. K. S. Dharun Vidyakar</span>
-        </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dharun.jpg" alt="Mr. K. S. Dharun Vidyakar" loading="lazy" style="object-position:center top;"></div>
+        <p class="person-name">Mr. K. S. Dharun Vidyakar</p>
+        <p class="person-role">Additional Secretary</p>
       </div>
-
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.6-6 6.5-6"/><path d="M11 14.3c1-.6 2-.9 3-.9 2.9 0 5.5 2.4 5.5 6"/></svg>
-          </div>
-          <h3>Additional Treasurers</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Ms. V. M. Harene</span>
-          <span class="name-pill">Ms. A. Shirustihaa</span>
-        </div>
-      </div>
-
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.6-6 6.5-6"/><path d="M11 14.3c1-.6 2-.9 3-.9 2.9 0 5.5 2.4 5.5 6"/></svg>
-          </div>
-          <h3>Joint Secretaries</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Mr. Mithik Karthikeyan</span>
-          <span class="name-pill">Mr. T. Kumaresan</span>
-          <span class="name-pill">Ms. K. Dharshini</span>
-          <span class="name-pill">Mr. S. Arnald</span>
-          <span class="name-pill">Mr. K. V. Nishanth</span>
-          <span class="name-pill">Ms. A. Rithikasri</span>
-          <span class="name-pill">Ms. C. Supriya</span>
-          <span class="name-pill">Mr. P. Soundarahari</span>
-        </div>
-      </div>
-
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.6-6 6.5-6"/><path d="M11 14.3c1-.6 2-.9 3-.9 2.9 0 5.5 2.4 5.5 6"/></svg>
-          </div>
-          <h3>Joint Treasurers</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Mr. K. Aravinth</span>
-          <span class="name-pill">Mr. K. Y. Sharvesh</span>
-          <span class="name-pill">Mr. A. L. Sethuram</span>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="bearer-groups wide reveal" style="margin-top:22px;">
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="3.2"/><circle cx="17" cy="8" r="3.2"/><path d="M2.5 20c0-3.6 2.6-6 5.5-6s5.5 2.4 5.5 6"/><path d="M11.5 14.3c.9-.6 2-.9 3-.9 2.9 0 5.5 2.4 5.5 6"/></svg>
-          </div>
-          <h3>Executive Members</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Mr. P. Dinesh Kumar</span>
-          <span class="name-pill">Mr. B. M. Dharnish</span>
-          <span class="name-pill">Ms. S. Krithika</span>
-          <span class="name-pill">Mr. K. Manivel Karthick</span>
-          <span class="name-pill">Ms. S. Srimathi</span>
-          <span class="name-pill">Ms. T. Yazhini</span>
-          <span class="name-pill">Ms. S. P. Kanika</span>
-          <span class="name-pill">Ms. N. Dhepiksha</span>
-          <span class="name-pill">Mr. R. S. Navaneethan</span>
-          <span class="name-pill">Ms. P. Pavithra</span>
-          <span class="name-pill">Mr. S. Sheshanth</span>
-          <span class="name-pill">Ms. B. Varunavi</span>
-          <span class="name-pill">Mr. J. V. Arulesh</span>
-          <span class="name-pill">Ms. N. T. Janani</span>
-          <span class="name-pill">Mr. K. Kanishwar</span>
-          <span class="name-pill">Ms. N. Maithraa</span>
-          <span class="name-pill">Ms. K. K. Samruka</span>
-          <span class="name-pill">Mr. V. Sharan</span>
-        </div>
       </div>
     </div>
 
-    <div class="bearer-groups reveal" style="margin-top:22px;">
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v13H8l-4 4V4Z"/><path d="M8 9h8M8 12h5"/></svg>
-          </div>
-          <h3>Newsletter Team</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Ms. V. Dhanusri</span>
-          <span class="name-pill">Ms. E. Dhanusri</span>
-          <span class="name-pill">Ms. J. Dhanushree</span>
-          <span class="name-pill">Ms. Poorani Rajavelu</span>
-          <span class="name-pill">Ms. S. Udhayanithi</span>
-          <span class="name-pill">Mr. R. Anish Karthick</span>
-          <span class="name-pill">Ms. K. S. Keshika</span>
-          <span class="name-pill">Mr. V. Udishkrishna</span>
-        </div>
+    <div class="team-block reveal">
+      <h3 class="team-title">Additional Treasurers</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/harene.jpg" alt="Ms. V. M. Harene" loading="lazy" style="object-position:center top;"></div>
+        <p class="person-name">Ms. V. M. Harene</p>
+        <p class="person-role">Additional Treasurer</p>
       </div>
-
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 21h8M12 18v3"/><circle cx="12" cy="11.5" r="3"/></svg>
-          </div>
-          <h3>Multimedia Team</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Mr. A. Anbuchelvan</span>
-          <span class="name-pill">Mr. C. Deva</span>
-          <span class="name-pill">Mr. K. Arun Prasath</span>
-          <span class="name-pill">Mr. M. Imthiyas</span>
-          <span class="name-pill">Mr. G. Sriram</span>
-          <span class="name-pill">Mr. R. V. Balakrishnan</span>
-          <span class="name-pill">Mr. S. Paven</span>
-          <span class="name-pill">Mr. S. P. Saravanan</span>
-        </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/shirustihaa.jpg" alt="Ms. A. Shirustihaa" loading="lazy"></div>
+        <p class="person-name">Ms. A. Shirustihaa</p>
+        <p class="person-role">Additional Treasurer</p>
       </div>
+      </div>
+    </div>
 
-      <div class="bearer-card">
-        <div class="bearer-card-head">
-          <div class="icon-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M8 9l2 2-2 2M13 13h3"/></svg>
-          </div>
-          <h3>Technical Team</h3>
-        </div>
-        <div class="name-grid">
-          <span class="name-pill">Ms. K. Deepika</span>
-          <span class="name-pill">Ms. A. Savithra</span>
-          <span class="name-pill">Mr. S. Jeevan</span>
-        </div>
+    <div class="team-block reveal">
+      <h3 class="team-title">Joint Secretaries</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/mithik.jpg" alt="Mr. Mithik Karthikeyan" loading="lazy"></div>
+        <p class="person-name">Mr. Mithik Karthikeyan</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/kumaresan.jpg" alt="Mr. T. Kumaresan" loading="lazy"></div>
+        <p class="person-name">Mr. T. Kumaresan</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dharshini.jpg" alt="Ms. K. Dharshini" loading="lazy"></div>
+        <p class="person-name">Ms. K. Dharshini</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/arnald.jpg" alt="Mr. S. Arnald" loading="lazy"></div>
+        <p class="person-name">Mr. S. Arnald</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/nishanth.jpg" alt="Mr. K. V. Nishanth" loading="lazy" style="object-position:center 20%;"></div>
+        <p class="person-name">Mr. K. V. Nishanth</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/rithikasri.jpg" alt="Ms. A. Rithikasri" loading="lazy"></div>
+        <p class="person-name">Ms. A. Rithikasri</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/supriya.jpg" alt="Ms. C. Supriya" loading="lazy"></div>
+        <p class="person-name">Ms. C. Supriya</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/soundarahari.png" alt="Mr. P. Soundarahari" loading="lazy"></div>
+        <p class="person-name">Mr. P. Soundarahari</p>
+        <p class="person-role">Joint Secretary</p>
+      </div>
+      </div>
+    </div>
+
+    <div class="team-block reveal">
+      <h3 class="team-title">Joint Treasurers</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/aravinth.jpg" alt="Mr. K. Aravinth" loading="lazy"></div>
+        <p class="person-name">Mr. K. Aravinth</p>
+        <p class="person-role">Joint Treasurer</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/sharvesh.jpg" alt="Mr. K. Y. Sharvesh" loading="lazy"></div>
+        <p class="person-name">Mr. K. Y. Sharvesh</p>
+        <p class="person-role">Joint Treasurer</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/sethuram.jpg" alt="Mr. A. L. Sethuram" loading="lazy"></div>
+        <p class="person-name">Mr. A. L. Sethuram</p>
+        <p class="person-role">Joint Treasurer</p>
+      </div>
+      </div>
+    </div>
+
+    <div class="team-block reveal">
+      <h3 class="team-title">Executive Members</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dineshkumar.jpg" alt="Mr. P. Dinesh Kumar" loading="lazy"></div>
+        <p class="person-name">Mr. P. Dinesh Kumar</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dharnish.jpg" alt="Mr. B. M. Dharnish" loading="lazy"></div>
+        <p class="person-name">Mr. B. M. Dharnish</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/krithika.png" alt="Ms. S. Krithika" loading="lazy"></div>
+        <p class="person-name">Ms. S. Krithika</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/manivel.jpg" alt="Mr. K. Manivel Karthick" loading="lazy"></div>
+        <p class="person-name">Mr. K. Manivel Karthick</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/srimathi.jpg" alt="Ms. S. Srimathi" loading="lazy"></div>
+        <p class="person-name">Ms. S. Srimathi</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/yazhini.png" alt="Ms. T. Yazhini" loading="lazy"></div>
+        <p class="person-name">Ms. T. Yazhini</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/kanika.jpg" alt="Ms. S. P. Kanika" loading="lazy"></div>
+        <p class="person-name">Ms. S. P. Kanika</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dhepiksha.jpg" alt="Ms. N. Dhepiksha" loading="lazy"></div>
+        <p class="person-name">Ms. N. Dhepiksha</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/navaneethan.jpg" alt="Mr. R. S. Navaneethan" loading="lazy"></div>
+        <p class="person-name">Mr. R. S. Navaneethan</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/pavithra.png" alt="Ms. P. Pavithra" loading="lazy"></div>
+        <p class="person-name">Ms. P. Pavithra</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/sheshanth.jpg" alt="Mr. S. Sheshanth" loading="lazy"></div>
+        <p class="person-name">Mr. S. Sheshanth</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/varunavi.jpg" alt="Ms. B. Varunavi" loading="lazy"></div>
+        <p class="person-name">Ms. B. Varunavi</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/arulesh.png" alt="Mr. J. V. Arulesh" loading="lazy"></div>
+        <p class="person-name">Mr. J. V. Arulesh</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/janani.jpg" alt="Ms. N. T. Janani" loading="lazy"></div>
+        <p class="person-name">Ms. N. T. Janani</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/kanishwar.jpg" alt="Mr. K. Kanishwar" loading="lazy"></div>
+        <p class="person-name">Mr. K. Kanishwar</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/maithraa.png" alt="Ms. N. Maithraa" loading="lazy"></div>
+        <p class="person-name">Ms. N. Maithraa</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/samruka.jpg" alt="Ms. K. K. Samruka" loading="lazy"></div>
+        <p class="person-name">Ms. K. K. Samruka</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/sharan.jpg" alt="Mr. V. Sharan" loading="lazy"></div>
+        <p class="person-name">Mr. V. Sharan</p>
+        <p class="person-role">Executive Member</p>
+      </div>
+      </div>
+    </div>
+
+    <div class="team-block reveal">
+      <h3 class="team-title">Newsletter Team</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dhanusri_v.jpg" alt="Ms. V. Dhanusri" loading="lazy"></div>
+        <p class="person-name">Ms. V. Dhanusri</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dhanusri_e.jpg" alt="Ms. E. Dhanusri" loading="lazy"></div>
+        <p class="person-name">Ms. E. Dhanusri</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/dhanushree.jpg" alt="Ms. J. Dhanushree" loading="lazy"></div>
+        <p class="person-name">Ms. J. Dhanushree</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/poorani.jpg" alt="Ms. Poorani Rajavelu" loading="lazy" style="object-position:center top;"></div>
+        <p class="person-name">Ms. Poorani Rajavelu</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/udhayanithi.jpg" alt="Ms. S. Udhayanithi" loading="lazy"></div>
+        <p class="person-name">Ms. S. Udhayanithi</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/anishkarthick.png" alt="Mr. R. Anish Karthick" loading="lazy"></div>
+        <p class="person-name">Mr. R. Anish Karthick</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/keshika.jpg" alt="Ms. K. S. Keshika" loading="lazy"></div>
+        <p class="person-name">Ms. K. S. Keshika</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/udishkrishna.jpg" alt="Mr. V. Udishkrishna" loading="lazy"></div>
+        <p class="person-name">Mr. V. Udishkrishna</p>
+        <p class="person-role">Newsletter Team</p>
+      </div>
+      </div>
+    </div>
+
+    <div class="team-block reveal">
+      <h3 class="team-title">Multimedia Team</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/anbuchelvan.jpg" alt="Mr. A. Anbuchelvan" loading="lazy" style="object-position:center top;"></div>
+        <p class="person-name">Mr. A. Anbuchelvan</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/deva.jpg" alt="Mr. C. Deva" loading="lazy"></div>
+        <p class="person-name">Mr. C. Deva</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/arunprasath.jpg" alt="Mr. K. Arun Prasath" loading="lazy"></div>
+        <p class="person-name">Mr. K. Arun Prasath</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/imthiyas.jpg" alt="Mr. M. Imthiyas" loading="lazy"></div>
+        <p class="person-name">Mr. M. Imthiyas</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/sriram.jpg" alt="Mr. G. Sriram" loading="lazy"></div>
+        <p class="person-name">Mr. G. Sriram</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/balakrishnan.jpg" alt="Mr. R. V. Balakrishnan" loading="lazy"></div>
+        <p class="person-name">Mr. R. V. Balakrishnan</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/paven.jpg" alt="Mr. S. Paven" loading="lazy"></div>
+        <p class="person-name">Mr. S. Paven</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/saravanan.png" alt="Mr. S. P. Saravanan" loading="lazy"></div>
+        <p class="person-name">Mr. S. P. Saravanan</p>
+        <p class="person-role">Multimedia Team</p>
+      </div>
+      </div>
+    </div>
+
+    <div class="team-block reveal">
+      <h3 class="team-title">Technical Team</h3>
+      <div class="person-grid">
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/deepika.jpg" alt="Ms. K. Deepika" loading="lazy"></div>
+        <p class="person-name">Ms. K. Deepika</p>
+        <p class="person-role">Technical Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/savithra.jpg" alt="Ms. A. Savithra" loading="lazy"></div>
+        <p class="person-name">Ms. A. Savithra</p>
+        <p class="person-role">Technical Team</p>
+      </div>
+      <div class="person-card">
+        <div class="person-photo"><img src="Images/bearers/jeevan.webp" alt="Mr. S. Jeevan" loading="lazy"></div>
+        <p class="person-name">Mr. S. Jeevan</p>
+        <p class="person-role">Technical Team</p>
+      </div>
       </div>
     </div>
   </section>
@@ -305,7 +470,7 @@
   </div>
   <div class="footer-bottom">
     <p>&copy; <span id="year"></span> Information Technology Association, Kongu Engineering College. All rights reserved.</p>
-    <p class="dev-credit">Designed &amp; Developed by <span>MohanRaja</span></p>
+    <p class="dev-credit">Designed &amp; Developed by <a href="https://mohanraja.me" target="_blank" rel="noopener noreferrer" class="dev-credit-link"><span>MohanRaja</span></a></p>
   </div>
 </footer>
 
